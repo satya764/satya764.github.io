@@ -454,7 +454,7 @@
             <p class="found">The eval caught a right answer with weak proof: all 3 of Microsoft's segments, but the cited passages didn't back them all up. Ask the Microsoft question.</p>
             <p class="learn"><b>Learned:</b> my citation checker read only the first 1,000 characters of each passage and failed a right answer. It reads the whole passage now. <b>Next:</b> questions from a real team, asked from Slack.</p>
             <figure class="shot"><img src="img/sec-slack-review.webp" width="1146" height="422" loading="lazy" alt="A Slack message from the SEC agent: an answer held for review because it has no sources, with Approve and Reject buttons"><figcaption>Slack review: an answer with no sources waits for a person to approve or reject it.</figcaption></figure>
-            <div class="tools"><span class="label">Tools &amp; features</span><ul><li>Python</li><li>FastAPI</li><li>pgvector (search in Postgres)</li><li>Claude API</li><li>LangGraph</li><li>MCP</li><li>136 tests</li></ul></div>
+            <div class="tools"><span class="label">Tools &amp; features</span><ul><li>Python</li><li>FastAPI</li><li>pgvector (search in Postgres)</li><li>Claude API</li><li>LangGraph</li><li>MCP</li><li>131 tests</li></ul></div>
             <div class="links"><a href="https://github.com/satya764/sec-research-agent">Code and evals</a><a href="https://github.com/satya764/sec-research-agent/blob/main/docs/case-study.md">Case study</a></div>
           </div>
           <div class="stage"><div class="lab" id="agent">
@@ -477,9 +477,9 @@
             <p class="kind">Search and testing for self-driving data</p>
             <h3 id="sm-h"><a href="#scenario-miner">scenario-miner</a></h3>
             <p class="one">Finds risky moments in real self-driving logs, and blocks forecasting models that get worse at them.</p>
-            <p class="found">The release gate stopped six of my own models. One looked 8.5% better on right turns and couldn't rule out a loss anywhere else, so it didn't ship.</p>
+            <p class="found">The release gate stopped six of my own models. One was 8.5% better on right turns, but the gate couldn't rule out losses on left turns, lane changes, high speed and cyclists nearby, so it didn't ship.</p>
             <p class="learn"><b>Learned:</b> an average gain can hide a loss on the scenes that matter, so the gate checks each kind of scene on its own. <b>Limit:</b> lane changes cut off at the edge of a clip can be missed.</p>
-            <div class="tools"><span class="label">Tools &amp; features</span><ul><li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>Argoverse 2</li><li>Ollama</li><li>123 tests</li></ul></div>
+            <div class="tools"><span class="label">Tools &amp; features</span><ul><li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>Argoverse 2</li><li>Ollama</li><li>130 tests</li></ul></div>
             <div class="links"><a href="https://satya764.github.io/scenario-miner/">Live demo</a><a href="https://github.com/satya764/scenario-miner">Code and evals</a></div>
           </div>
           <div class="stage"><div class="lab" id="sm">
