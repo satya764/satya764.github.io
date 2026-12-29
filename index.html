@@ -392,7 +392,7 @@
     <div class="txt">
       <h2 id="about-h" class="label">About me</h2>
       <p>I'm Satya, an AI engineer in San Diego. I build AI for banks and hospitals that <em>shows its work</em>: it cites its sources, gets tested on questions I checked by hand, and hands anything it can't back up to a person.</p>
-      <p>An agent that answers questions from SEC filings scored 79 of 79. A radiology sandbox I broke on purpose found an interface engine saying "accepted" for orders it never saved. A benchmark catches models making up earnings numbers. Before this, seven years of Python and Swift, most recently on macOS at Apple.</p>
+      <p>An agent that answers questions from SEC filings scored 79 of 79. A radiology sandbox I broke on purpose found an interface engine saying "accepted" for orders it never saved. A benchmark catches models making up earnings numbers. A search tool for self-driving logs gets 94% of its matches right on scenes it never saw, and its release gate stopped six of my own models. Before this, seven years of Python and Swift, most recently on macOS at Apple.</p>
     </div>
   </section>
 
@@ -417,7 +417,7 @@
     <h2 id="career-h">My career &amp;<br><span>experience</span></h2>
     <div class="tlw" id="tl"><div class="fill" id="fill"></div>
     <ol class="tl">
-      <li><div class="who"><b>AI Engineer</b><span>Independent, San Diego</span></div><div class="what"><span class="when">Now</span><p>Radiology IT sandbox, an SEC filings agent and FreshFin, all open source with tests and evals.</p></div></li>
+      <li><div class="who"><b>AI Engineer</b><span>Independent, San Diego</span></div><div class="what"><span class="when">Now</span><p>Radiology IT sandbox, an SEC filings agent, FreshFin and scenario-miner, all open source with tests and evals.</p></div></li>
       <li><div class="who"><b>macOS Engineer</b><span>Apple</span></div><div class="what"><span class="when">2026</span><p>Server sync for native macOS apps in Swift and Objective-C: batched API calls and regression tests built from real server responses.</p></div></li>
       <li><div class="who"><b>Software Developer</b><span>Securin</span></div><div class="what"><span class="when">2024–25</span><p>Vulnerability scoring in Python and scikit-learn that cut triage time by 25%.</p></div></li>
       <li><div class="who"><b>Software Developer</b><span>LynxTech Group</span></div><div class="what"><span class="when">2023–24</span><p>Data pipelines and automated SQL and Python reporting that removed 15+ hours a week of manual work.</p></div></li>
@@ -538,10 +538,32 @@
           </div>
         </div></div>
         </div>
+        <div class="slide" data-i="3">
+          <div class="meta">
+            <div class="num">04</div>
+            <h3>scenario-miner</h3>
+            <p class="one">Finds risky moments in real self-driving logs, and blocks forecasting models that get worse at them.</p>
+            <p class="found">The release gate stopped six of my own models. One looked 8.5% better on right turns and couldn't rule out a loss anywhere else, so it didn't ship.</p>
+            <div class="tools"><span class="label">Tools &amp; features</span><ul><li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>Argoverse 2</li><li>Ollama</li><li>123 tests</li></ul></div>
+            <div class="links"><a href="https://satya764.github.io/scenario-miner/">Live demo</a><a href="https://github.com/satya764/scenario-miner">Code and evals</a></div>
+          </div>
+          <div class="stage"><div class="lab" id="sm">
+          <div class="lab-head"><p>A real cut-in from the search console. Open it to replay any of 12 questions.</p></div>
+          <a class="lab-body" href="https://satya764.github.io/scenario-miner/#search" style="display:block;padding:0;line-height:0">
+            <img src="https://satya764.github.io/scenario-miner/img/search.png" alt="The scenario-miner search console: a top-down replay of a car cutting in front of the self-driving car, with three 6-second forecasts and the list of 12 questions" loading="lazy" style="width:100%;height:auto;display:block">
+          </a>
+          <div class="totals" aria-label="Measured results">
+            <div><b>94%</b><span>matches right on unseen scenes</span></div>
+            <div><b>24/24</b><span>valid programs from a local 8B model</span></div>
+            <div><b>&minus;34%</b><span>forecast error vs constant velocity</span></div>
+            <div><b>6</b><span>of my own models stopped by the gate</span></div>
+          </div>
+        </div></div>
+        </div>
       </div>
       <div class="ctrl">
         <button class="arr" type="button" id="prev" aria-label="Previous project">&#8592;</button>
-        <div class="dots" id="dots"><button type="button" aria-label="Project 1" aria-current="true"></button><button type="button" aria-label="Project 2" aria-current="false"></button><button type="button" aria-label="Project 3" aria-current="false"></button></div>
+        <div class="dots" id="dots"><button type="button" aria-label="Project 1" aria-current="true"></button><button type="button" aria-label="Project 2" aria-current="false"></button><button type="button" aria-label="Project 3" aria-current="false"></button><button type="button" aria-label="Project 4" aria-current="false"></button></div>
         <button class="arr" type="button" id="next" aria-label="Next project">&#8594;</button>
       </div>
     </div>
@@ -556,7 +578,7 @@
 
   <section id="contact" data-av="gone" aria-labelledby="contact-h">
     <h2 id="contact-h" class="wide">Let's build AI<br><span>that can't be wrong</span></h2>
-    <p class="say">Open to forward deployed and applied AI engineer roles in the US, in finance and healthcare.</p>
+    <p class="say">Open to forward deployed and applied AI engineer roles in the US, in finance, healthcare and autonomous driving.</p>
     <button class="mail" type="button" id="mail" data-email="nsatyateja98@gmail.com"><span id="mail-t">nsatyateja98@gmail.com</span><small>COPY</small></button>
     <footer><span>San Diego</span><span>&copy; 2026 Satya Nimmakayala</span></footer>
   </section>
